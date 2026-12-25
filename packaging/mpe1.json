@@ -1,0 +1,32 @@
+{
+  "name": "MyVideoImporter",
+  "id": "c1d2e3f4-a5b6-4c7d-8e8f-9a0b1c2d3e4f",
+  "version": [
+    1,
+    2,
+    1,
+    0
+  ],
+  "author": "gheitmann",
+  "homepage": "",
+  "forum_page": "",
+  "description": "MyVideoImporter plugin for MediaPortal 1.39.",
+  "release_date": "2026-12-25T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/{3e0cdaf9-7327-465e-b13e-9bf42591759d}-MyVideoImporter.dll",
+      "dest": "%Base%\\plugins\\Windows\\MyVideoImporter.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{c2eab1ba-0331-4372-80c0-fe560ec77f5f}-en.xml",
+      "dest": "%Language%\\MyVideoImporter\\en.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{b409cb17-1a68-48d9-976e-e82760ce6e13}-ru.xml",
+      "dest": "%Language%\\MyVideoImporter\\ru.xml",
+      "update": "OverwriteIfOlder"
+    }
+  ]
+}
