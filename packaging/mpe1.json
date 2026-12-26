@@ -4,14 +4,14 @@
   "version": [
     1,
     2,
-    1,
+    2,
     0
   ],
   "author": "gheitmann",
   "homepage": "",
   "forum_page": "",
   "description": "MyVideoImporter plugin for MediaPortal 1.39.",
-  "release_date": "2026-12-25T00:00:00",
+  "release_date": "2026-12-26T00:00:00",
   "files": [
     {
       "local": "packaging/payload/{3e0cdaf9-7327-465e-b13e-9bf42591759d}-MyVideoImporter.dll",

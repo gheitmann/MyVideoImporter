@@ -76,6 +76,11 @@ namespace MyVideoImporter
 
     #region ISetupForm Members
 
+    public override string GetModuleName()
+    {
+      return "MyVideo Importer";
+    }
+
     public string PluginName()
     {
       return "MyVideo Importer";
